@@ -1,0 +1,52 @@
+{
+ "all_fires": {
+  "n_fires": 208,
+  "leak_median": -0.0006,
+  "leak_mean": -0.0001,
+  "leak_wilcoxon_p": 0.17020613201953338,
+  "early_n": 24,
+  "late_n": 141,
+  "early_leak_mean": -0.001,
+  "early_leak_mean_95ci": [
+   -0.0033,
+   0.0013
+  ],
+  "early_vs_late_mannwhitney_p": 0.5712687956259545,
+  "leak_vs_ignition_day_spearman": [
+   0.11713539870637002,
+   0.09199327799190654
+  ],
+  "fire_signal_median": 0.04,
+  "fire_signal_share_positive": 0.885,
+  "fire_signal_wilcoxon_p_greater": 1.9923114994133976e-31,
+  "fire_signal_by_region_median": {
+   "AZNM": 0.015,
+   "CA": 0.0616
+  }
+ },
+ "forest_only_fires": {
+  "n_fires": 171,
+  "leak_median": -0.0008,
+  "leak_mean": 0.0,
+  "leak_wilcoxon_p": 0.2858187852556573,
+  "early_n": 19,
+  "late_n": 117,
+  "early_leak_mean": -0.0024,
+  "early_leak_mean_95ci": [
+   -0.0046,
+   -0.0003
+  ],
+  "early_vs_late_mannwhitney_p": 0.16157371797998643,
+  "leak_vs_ignition_day_spearman": [
+   0.1380043419451797,
+   0.07185632435807626
+  ],
+  "fire_signal_median": 0.0342,
+  "fire_signal_share_positive": 0.871,
+  "fire_signal_wilcoxon_p_greater": 3.462348469569597e-25,
+  "fire_signal_by_region_median": {
+   "AZNM": 0.0124,
+   "CA": 0.0583
+  }
+ }
+}
