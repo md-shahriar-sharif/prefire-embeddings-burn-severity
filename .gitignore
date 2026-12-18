@@ -1,0 +1,11 @@
+# Large Earth Engine sample exports (kept in Google Drive)
+data/exports/*_samples*.csv
+data/exports/full_*.csv
+# Large derived tables (regenerate with the scripts)
+data/processed/crossregion_thinned.csv
+data/processed/analysis_table*
+data/processed/qc_*
+__pycache__/
+*.pyc
+.DS_Store
+.ipynb_checkpoints/
